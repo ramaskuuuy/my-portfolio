@@ -16,7 +16,7 @@ export default function Home() {
     <main>
       <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
 
-      {/* Kalau home → tampil semua section + footer */}
+      {/* tampil semua section*/}
       {activeSection === "home" && (
         <>
           <Hero />
@@ -25,7 +25,7 @@ export default function Home() {
           <Projects />
           <Contact />
 
-          {/* Footer hanya di home */}
+          {/* Footer */}
           <footer className="bg-gray-50 border-t border-gray-100 py-12">
             <div className="max-w-6xl mx-auto px-6">
               <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">

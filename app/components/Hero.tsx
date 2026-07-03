@@ -5,7 +5,7 @@ export default function Hero() {
     <section id="home" className="min-h-screen bg-white flex items-center pt-16">
       <div className="max-w-6xl mx-auto px-6 w-full flex flex-col-reverse md:flex-row items-center justify-between gap-12">
 
-        {/* Teks Kiri */}
+        {/* Teks on the left */}
         <div className="flex-1">
           <div className="inline-flex items-center gap-2 bg-orange-100 border border-orange-200 text-orange-500 text-sm px-4 py-2 rounded-full mb-6">
             <span className="w-2 h-2 bg-orange-500 rounded-full"></span>
@@ -44,7 +44,7 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Foto Kanan */}
+        {/* Photo on the right*/}
         <div className="flex-1 flex justify-center">
           <div className="w-72 h-72 md:w-90 md:h-90 rounded-2xl overflow-hidden border-4 border-orange-500">
             <Image

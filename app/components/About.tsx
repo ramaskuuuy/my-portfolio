@@ -12,7 +12,7 @@ export default function About() {
                     Tentang Saya
                 </h2>
                 <div className="flex flex-col md:flex-row gap-12">
-                    {/* text kiri */}
+                    {/* left text */}
                     <div className="flex-1">
                         <p className="text-gray-600 leading-relaxed mb-6">
                             Saya adalah seorang Pengembang Perangkat Lunak yang termotivasioleh tantangan untuk mengubah ide-ide kompleks menjadi solusi digital yang fungsional, bermanfaat, terbarukan dan berpusat pada pengguna.Dengan fokus di bidang DevOps, Web Development, dan AI,msaya terus belajar dan mengembangkan diri untuk memberikan solusi terbaik di setiap proyek yang saya kerjakan.
@@ -33,7 +33,7 @@ export default function About() {
                             </a>
                         </div>
                     </div>
-                    {/* kanan info kontak */}
+                    {/* Contact information (right side) */}
                     <div className="md:w-64">
                         <p className="text-sm font-semibold text-gray-700 uppercase tracking-wide mb-4">
                             Info Kontak
