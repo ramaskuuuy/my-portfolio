@@ -15,7 +15,7 @@ export default function About() {
                     {/* left text */}
                     <div className="flex-1">
                         <p className="text-gray-600 leading-relaxed mb-6">
-                            Saya adalah seorang Pengembang Perangkat Lunak yang termotivasioleh tantangan untuk mengubah ide-ide kompleks menjadi solusi digital yang fungsional, bermanfaat, terbarukan dan berpusat pada pengguna.Dengan fokus di bidang DevOps, Web Development, dan AI,msaya terus belajar dan mengembangkan diri untuk memberikan solusi terbaik di setiap proyek yang saya kerjakan.
+                            Saya adalah seorang Pengembang Perangkat Lunak yang termotivasi oleh tantangan untuk mengubah ide-ide kompleks menjadi solusi digital yang fungsional, bermanfaat, terbarukan dan berpusat pada pengguna.Dengan fokus di bidang DevOps, Web Development, dan AI,saya terus belajar dan mengembangkan diri untuk memberikan solusi terbaik di setiap proyek yang saya kerjakan.
                         </p>
                         <p className="text-black-600 font-semibold leading-relaxed mb-6">
                              Temukan saya di
