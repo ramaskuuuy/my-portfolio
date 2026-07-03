@@ -16,7 +16,6 @@ export default function Home() {
     <main>
       <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
 
-      {/* tampil semua section*/}
       {activeSection === "home" && (
         <>
           <Hero />
@@ -108,7 +107,7 @@ export default function Home() {
               {/* Bottom Bar */}
               <div className="border-t border-gray-200 pt-6 flex flex-col md:flex-row items-center justify-between gap-2">
                 <p className="text-gray-400 text-sm">
-                  © 2025 Muhammad Nur Ramadhani.
+                  © 2026 Muhammad Nur Ramadhani.
                 </p>
                 <p className="text-gray-400 text-sm">
                   DevOps · Web Dev · AI Enthusiast
