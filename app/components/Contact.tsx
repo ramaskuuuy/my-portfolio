@@ -9,14 +9,14 @@ const contacts = [
     },
     {
         label: "LinkedIn",
-        value: "linkedin.com/in/ramaskuuuy",
-        href: "https://linkedin.com/in/ramaskuuuy",
+        value: "linkedin.com/in/muhammad-nur-ramadhani-3a6b91383",
+        href: "https://www.linkedin.com/in/muhammad-nur-ramadhani-3a6b91383",
         icon: <FaLinkedin size={24}/>,
     },
     {
         label: "Email",
-        value: "ramaskuuuy@gmail.com",
-        href: "mailto:ramaskuuuy@gmail.com",
+        value: "mnurramadhani11@gmail.com",
+        href: "mailto:mnurramadhani11@gmail.com",
         icon: <FaEnvelope size={24}/>,
     }
 ];
@@ -59,12 +59,6 @@ export default function Contact() {
                             </div>
                         </a>
                     ))}
-                </div>
-                {/* footer */}
-                <div className="border-t border-gray-100 pt-8 text-center ">
-                    <p className="text-gray-400 text-sm">
-                        @ 2025 Muhammad Nur Ramadhani. All rights reserved.
-                    </p>
                 </div>
             </div>
         </section>
