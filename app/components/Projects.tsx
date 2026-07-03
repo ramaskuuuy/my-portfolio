@@ -34,7 +34,7 @@ export default function Projects() {
 
         {/* Label */}
         <p className="text-orange-500 font-semibold uppercase tracking-widest text-sm mb-2">
-          Portfolio
+          Portofolio
         </p>
         <div className="flex items-center justify-between mb-12">
           <h2 className="text-3xl font-bold text-gray-800">
